@@ -34,13 +34,3 @@ Building web experiences that blend clean development with AI-assisted creativit
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ---
-
-## GitHub Stats:
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=josh112703&layout=compact&theme=dark" alt="Top Languages" width="48%" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=josh112703&show_icons=true&theme=dark" alt="GitHub Stats" width="48%" />
-</p>
----
-
-
